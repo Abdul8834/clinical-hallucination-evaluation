@@ -1,0 +1,17 @@
+torch>=2.1
+transformers>=4.43
+accelerate
+sentence-transformers
+spacy>=3.6
+scispacy
+rouge-score
+bert-score
+selfcheckgpt
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
+openpyxl
+tqdm
